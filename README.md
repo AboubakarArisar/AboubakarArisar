@@ -1,12 +1,12 @@
-<a href="https://aboubakarisar.tech"><img src="./assets/hero.svg" width="100%" alt="Abou Bakar Arisar, full-stack developer and browser game maker from Sindh, now in Lahore" /></a>
+<a href="https://aboubakarisar.tech"><img src="./assets/hero.svg" width="100%" alt="Abou Bakar Arisar • Full-stack developer in Lahore, Pakistan • Open to work" /></a>
 
-<p align="center"><strong><a href="https://aboubakarisar.tech">Portfolio ↗</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/aboubakarisar/">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:aboubakar.dev@gmail.com">Email me</a></strong></p>
+<p align="center">
+<a href="https://aboubakarisar.tech"><strong>Portfolio</strong></a>　✦　<a href="https://www.linkedin.com/in/aboubakar-arisar/">LinkedIn</a>　✦　<a href="https://www.youtube.com/@pindaricoders">YouTube</a>　✦　<a href="mailto:aboubakar.dev@gmail.com">Email</a>
+</p>
 
-I built **CastleHub** because I kept losing track of what friends were making in Slack. In **LAST LIGHT**, you play football by drawing. I love building both kinds of things, from tools my community needs to games that sound a little odd until you try them.
+<p align="center">I’m Abou. I build web apps and browser games. In LAST LIGHT, you draw to play football. In Typeverse, your keyboard is the controller.</p>
 
-I’m based in **Lahore, Pakistan**, and open to remote and on-site **full-stack or backend roles**.
-
-## Try something I built
+### 🕹️ Select a project
 
 <table>
 <tr>
@@ -22,14 +22,13 @@ I’m based in **Lahore, Pakistan**, and open to remote and on-site **full-stack
 <p align="center"><a href="https://aboubakarisar.tech"><strong>All projects ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/AboubakarArisar/typeverse">Typeverse source</a> &nbsp; · &nbsp; <a href="https://github.com/AboubakarArisar/droplr-frontend">Droplr source</a></p>
 
 
-## What I work with
 
-**Frontend** · TypeScript, React, Next.js, Tailwind CSS  
-**Backend** · Node.js, Express, PostgreSQL, MongoDB, Redis  
-**Games** · Three.js, Preact, Supabase
+### ⚡ Loadout
+
+<p align="center"><img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,redis,docker,threejs,git&amp;perline=6" width="390" alt="TypeScript, React, Next.js, Tailwind, Node, Express, MongoDB, PostgreSQL, Redis, Docker, Three.js and Git" /></p>
 
 <details>
-<summary><strong>Inside CastleHub</strong></summary>
+<summary><strong>Unlock the story behind CastleHub</strong></summary>
 
 When someone shared a build in Slack, the conversation would move on quickly. I wanted a place where you could come back a week later, find the project, and see what people were working on.
 
@@ -37,12 +36,5 @@ When someone shared a build in Slack, the conversation would move on quickly. I 
 
 </details>
 
-<details>
-<summary><strong>GitHub activity and what I’m reading</strong></summary>
-<br />
 
-<img width="660" src="https://streak-stats.demolab.com?user=AboubakarArisar&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=A78BFA&amp;fire=F472B6&amp;currStreakLabel=22D3EE" alt="GitHub contribution streak" />
-
-<a href="https://app.daily.dev/pindaricoders"><img src="https://api.daily.dev/devcards/v2/n9aj4LjPy06brwkx5lWtp.png?type=wide&amp;r=i5a" width="620" alt="Aboubakar's daily.dev card" /></a>
-
-</details>
+<p align="center"><strong>Continue?</strong>　<a href="mailto:aboubakar.dev@gmail.com">Yes, let’s build something</a>　·　<a href="https://typeverse.aboubakarisar.tech">One more game</a></p>
