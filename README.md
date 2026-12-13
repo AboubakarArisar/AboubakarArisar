@@ -37,4 +37,55 @@ When someone shared a build in Slack, the conversation would move on quickly. I 
 </details>
 
 
+### 🐈 Where’s the station cat?
+
+The cat from my banner is hiding in one of three boxes. Follow its box, then open **A**, **B** or **C** below. The animation loops if you miss the start.
+
+<img src="./assets/cat-1.svg" width="100%" alt="Round 1. Start at A. Swap A and B, then B and C, then A and B, then B and C." />
+
+<details>
+<summary><strong>Box A</strong></summary>
+
+Just an old train ticket. Try again.
+
+</details>
+
+<details>
+<summary><strong>Box B</strong></summary>
+
+💚 **You found the cat!** Same rules, twice as many swaps. Watch for the next loop.
+
+<img src="./assets/cat-2.svg" width="100%" alt="Round 2. Start at C. Swap B and C, then A and B, then B and C, then A and B, then B and C, then B and C, then A and B, then B and C." />
+
+<details>
+<summary><strong>Box A</strong></summary>
+
+🏆 **Midnight Line champion** · You found the cat twice. [Play a typing game next →](https://typeverse.aboubakarisar.tech)
+
+</details>
+
+<details>
+<summary><strong>Box B</strong></summary>
+
+A collar with a tiny bell. Keep looking.
+
+</details>
+
+<details>
+<summary><strong>Box C</strong></summary>
+
+A few paw prints. You just missed it.
+
+</details>
+
+
+</details>
+
+<details>
+<summary><strong>Box C</strong></summary>
+
+A few paw prints. You just missed it.
+
+</details>
+
 <p align="center"><strong>Continue?</strong>　<a href="mailto:aboubakar.dev@gmail.com">Yes, let’s build something</a>　·　<a href="https://typeverse.aboubakarisar.tech">One more game</a></p>
